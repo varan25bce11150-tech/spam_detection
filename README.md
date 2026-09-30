@@ -77,34 +77,25 @@ The dataset is cleaned and processed using the following steps:
 
 ## ▶️ Getting Started
 
-### 1️⃣ Clone the Repository
-```bash
-git clone https://github.com/your-username/sms-spam-detection.git
-cd sms-spam-detection
-````
-
----
-
-### 2️⃣ Install Dependencies
+### 1. Clone the Repository
 
 ```bash
-pip install -r requirements.txt
+git clone https://github.com/varan25bce11150-tech/spam_detection.git
+cd spam_detection
 ```
 
----
+### 2. Install Dependencies
 
-### 3️⃣ Run Training
+Install the required Python libraries:
 
 ```bash
-python src/train.py
+pip install numpy pandas nltk scikit-learn
 ```
 
----
-
-### 4️⃣ Predict Custom Message
+### 3. Run the Project
 
 ```bash
-python src/predict.py
+python sms_spam_detection.py
 ```
 
 ---
